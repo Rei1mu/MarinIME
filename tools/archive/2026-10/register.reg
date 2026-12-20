@@ -1,0 +1,53 @@
+Windows Registry Editor Version 5.00
+
+; ---------------------------------------------------------------------------
+; MarinIME TSF registration.
+;
+; Register this file (right-click -> Import, or `reg import`) AFTER building
+; (zig build). It wires three things:
+;
+;   1. The COM in-proc server: CLSID_MarinTextService (defined in
+;      src\tsf.zig) -> the marin_tsf.dll in zig-out\bin.
+;   2. The TSF input-method category (inputprocessor category GUID
+;      {B32AD1F3-3229-4DD4-8731-12E6DF6B6D4D}).
+;   3. The input processor profile (keyboard-layout style, the
+;      ITfInputProcessorProfiles the service implements), bound to en-US
+;      (0x0409) so it appears under the English keyboard layout in the
+;      language bar. Chinese/Japanese input is handled inside the service
+;      (Shift cycles en/zh/ja), not via extra language-bar profiles.
+;
+; After import: log off and back on (or restart the CTF services) so the TSF
+; manager re-enumerates profiles, then switch to "MarinIME" in the language
+; bar (Win+Space).
+;
+; Unregister: remove the keys below (or run an unregister.reg).
+; ---------------------------------------------------------------------------
+
+; --- 1. COM in-proc server -------------------------------------------------
+
+[HKEY_CLASSES_ROOT\CLSID\{7A1B4C9E-2D3F-4E5A-9B6C-1D2E3F4A5B6C}]
+@="MarinIME Text Service"
+
+[HKEY_CLASSES_ROOT\CLSID\{7A1B4C9E-2D3F-4E5A-9B6C-1D2E3F4A5B6C}\InprocServer32]
+@="D:\\dev\\MarinIME\\zig-out\\bin\\marin_tsf.dll"
+"ThreadingModel"="Both"
+
+; --- 2. TSF input-method category -------------------------------------------
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\inputmethod\Categories\{B32AD1F3-3229-4DD4-8731-12E6DF6B6D4D}]
+"Display name"="Marin Input Methods"
+
+; --- 3. Input processor profile (keyboard-layout style, en-US) --------------
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\inputmethod\Profiles\{7A1B4C9E-2D3F-4E5A-9B6C-1D2E3F4A5B6C}]
+"Display name"="MarinIME"
+"CLSID"="{7A1B4C9E-2D3F-4E5A-9B6C-1D2E3F4A5B6C}"
+"Category"="{B32AD1F3-3229-4DD4-8731-12E6DF6B6D4D}"
+"Language profile"=dword:00000804
+
+; --- 4. CTF input processor profile (per-category store) --------------------
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\CTF\InputProcessorProfile\{B32AD1F3-3229-4DD4-8731-12E6DF6B6D4D}\{7A1B4C9E-2D3F-4E5A-9B6C-1D2E3F4A5B6C}]
+"Category"="{B32AD1F3-3229-4DD4-8731-12E6DF6B6D4D}"
+"Display name"="MarinIME"
+"Language profile"=dword:00000804

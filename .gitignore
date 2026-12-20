@@ -1,0 +1,46 @@
+# Build output and caches.
+zig-out/
+.zig-cache/
+.zig-cache-global/
+.zig-global/
+.zig-local/
+.tmpbuild/
+*.pdb
+
+# Zig package cache. Machine-local: dvui is fetched by hash and lives here,
+# not in the repo. On this machine Zig's TLS cannot load the Windows CA store,
+# so `scripts/fetch-deps.ps1` pre-seeds this cache offline. Never committed.
+.zig-global-cache/
+# Local probe binaries and symbols (not source)
+probe_*
+!probe_*.zig
+*.lib
+
+# Tooling / environment artifacts
+.cache/
+.tba/
+.tmp/
+.toolchain/
+.workbuddy-ai/
+.zig-tmp/
+.zig-cache-clean/
+tmp/
+zig-pkg/
+devMarinIME.zig-cache-global/
+.dsh_*.json
+AGENTS.md
+AGENTS.md.tba.bak
+.ca-bundle.pem
+zig/
+tba.cmd
+
+# Python bytecode, logs, and local binaries
+__pycache__/
+*.pyc
+*.log
+*.exe
+*.dll
+tools/archive/2026-10/_dump_*.txt
+tools/archive/2026-10/_reg_dump.txt
+tools/archive/2026-10/reg_import_result.txt
+

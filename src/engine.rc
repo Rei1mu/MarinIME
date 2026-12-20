@@ -1,0 +1,17 @@
+// Resource script for marin_engine.exe.
+//
+// The only resource is the application manifest: it is what makes the engine
+// ask for administrator rights (`requireAdministrator`), so the OS — not the
+// adapter — decides how the process is created.
+//
+// The type is written as the number 24, not as the symbol `RT_MANIFEST`.
+// resinator (zig's rc) has no winuser.h builtins: it turned `RT_MANIFEST` into
+// a *named* resource type, i.e. a string "RT_MANIFEST" in the resource
+// directory. Windows' loader only looks for numeric type 24 / id 1
+// (CREATEPROCESS_MANIFEST_RESOURCE_ID), so the manifest was embedded but never
+// read and the engine still started unelevated. Verified with
+// tools/_verify_manifest.py, which parses the PE resource directory.
+//
+// resinator resolves the .manifest path relative to this .rc file, so both
+// live in src/.
+1 24 "engine.manifest"

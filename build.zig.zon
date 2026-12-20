@@ -1,0 +1,32 @@
+.{
+    .name = .marinime,
+    .version = "0.0.0",
+    .fingerprint = 0xa0b16406638a825e,
+    .minimum_zig_version = "0.17.0",
+    // dvui is a normal hashed git dependency, pinned to a commit.
+    //
+    // Zig 0.17's `zig fetch` cannot load the Windows CA store on this machine:
+    // `std.crypto.Certificate.Bundle.rescan` -> `rescanWindows` fails and the
+    // HTTP client reports `CertificateBundleLoadFailure`. There is no env
+    // override (no `SSL_CERT_FILE` support). So HTTPS fetching is unavailable.
+    //
+    // Workaround: pre-seed the global package cache offline. `scripts/fetch-deps.ps1`
+    // downloads the pinned tarballs with the system `curl.exe` (schannel) and
+    // feeds each one to `zig fetch file:...`, which computes the same content
+    // hashes and writes `p/<hash>.tar.gz` into `.zig-global-cache`. After that,
+    // `zig build` resolves this dependency from cache with no network access.
+    // On a machine with a working Zig TLS stack, a plain `zig build` fetches
+    // the URL below directly and the script is unnecessary.
+    .dependencies = .{
+        .dvui = .{
+            .url = "git+https://github.com/david-vanderson/dvui#4ed19f847fd0ec6ec97f9600316d86c0e0cd255c",
+            .hash = "dvui-0.6.0-dev-AQFJmaGoBAG4gedKz36Pkv4RuRs86V5BjXavPsYijdkp",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "assets",
+    },
+}

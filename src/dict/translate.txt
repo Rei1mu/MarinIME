@@ -1,0 +1,649 @@
+# 内置中→英/日对照表（离线，无网络依赖）。
+# 每行四列，TAB 分隔：  中文 <TAB> 英文 <TAB> 日文 <TAB> 词性
+# 词性用缩写：n 名词 / v 动词 / adj 形容词 / adv 副词 / pron 代词 /
+#             num 数词 / mw 量词 / conj 连词 / prep 介词 / int 感叹词 /
+#             phr 短语 / part 助词 / aux 助动词 / attr 修饰语
+# 以 # 开头的行与空行被忽略。同一中文词以第一次出现为准。
+我爱你	i love you	愛してる	phr
+你好	hello	こんにちは	int
+您好	hello (polite)	こんにちは	int
+谢谢	thank you	ありがとう	phr
+谢谢你	thank you	ありがとう	phr
+再见	goodbye	さようなら	int
+对不起	sorry	ごめんなさい	phr
+没关系	it's okay	大丈夫です	phr
+不客气	you're welcome	どういたしまして	phr
+请问	may i ask	すみませんが	int
+早上好	good morning	おはよう	int
+晚上好	good evening	こんばんは	int
+晚安	good night	おやすみなさい	int
+生日快乐	happy birthday	お誕生日おめでとう	phr
+辛苦了	thanks for your hard work	お疲れ様です	phr
+加油	come on	頑張って	int
+好的	okay	はい	int
+是的	yes	はい	int
+不是	no	いいえ	int
+可以	can / may	できる	aux
+不行	not allowed	だめ	adj
+没问题	no problem	問題ない	phr
+什么	what	何	pron
+为什么	why	なぜ	adv
+怎么	how	どう	adv
+怎么样	how about	どうですか	phr
+哪里	where	どこ	pron
+谁	who	誰	pron
+什么时候	when	いつ	pron
+多少	how much	いくら	pron
+这个	this	これ	pron
+那个	that	それ	pron
+这里	here	ここ	pron
+那里	there	そこ	pron
+现在	now	今	adv
+今天	today	今日	n
+明天	tomorrow	明日	n
+昨天	yesterday	昨日	n
+后天	day after tomorrow	明後日	n
+前天	day before yesterday	一昨日	n
+今年	this year	今年	n
+去年	last year	去年	n
+明年	next year	来年	n
+上午	morning	午前	n
+下午	afternoon	午後	n
+中午	noon	正午	n
+晚上	evening	夜	n
+星期	week	曜日	n
+时间	time	時間	n
+小时	hour	時間	n
+分钟	minute	分	n
+早上	morning	朝	n
+中国	china	中国	n
+中文	chinese language	中国語	n
+汉语	chinese	中国語	n
+英语	english	英語	n
+日语	japanese	日本語	n
+日本	japan	日本	n
+美国	america	アメリカ	n
+北京	beijing	北京	n
+上海	shanghai	上海	n
+世界	world	世界	n
+国家	country	国	n
+城市	city	都市	n
+地方	place	場所	n
+家	home	家	n
+房子	house	家	n
+学校	school	学校	n
+大学	university	大学	n
+老师	teacher	先生	n
+学生	student	学生	n
+同学	classmate	クラスメート	n
+朋友	friend	友達	n
+同事	colleague	同僚	n
+家人	family	家族	n
+爸爸	father	お父さん	n
+妈妈	mother	お母さん	n
+哥哥	elder brother	お兄さん	n
+姐姐	elder sister	お姉さん	n
+弟弟	younger brother	弟	n
+妹妹	younger sister	妹	n
+儿子	son	息子	n
+女儿	daughter	娘	n
+孩子	child	子供	n
+先生	mr. / sir	さん	n
+女士	madam	さん	n
+人	person	人	n
+名字	name	名前	n
+工作	work	仕事	n
+公司	company	会社	n
+钱	money	お金	n
+东西	thing	物	n
+事	matter	こと	n
+问题	problem	問題	n
+话	words	話	n
+字	character	字	n
+书	book	本	n
+手机	cell phone	携帯電話	n
+电脑	computer	パソコン	n
+电话	telephone	電話	n
+车	car	車	n
+路	road	道	n
+水	water	水	n
+茶	tea	お茶	n
+咖啡	coffee	コーヒー	n
+饭	meal	ご飯	n
+菜	dish	料理	n
+肉	meat	肉	n
+鱼	fish	魚	n
+水果	fruit	果物	n
+苹果	apple	りんご	n
+鸡蛋	egg	卵	n
+牛奶	milk	牛乳	n
+面包	bread	パン	n
+酒	alcohol	お酒	n
+天气	weather	天気	n
+雨	rain	雨	n
+雪	snow	雪	n
+风	wind	風	n
+太阳	sun	太陽	n
+月亮	moon	月	n
+天	sky / day	空	n
+年	year	年	n
+月	month	月	n
+日	day	日	n
+早上	early morning	朝	n
+颜色	color	色	n
+红色	red	赤	n
+蓝色	blue	青	n
+绿色	green	緑	n
+白色	white	白	n
+黑色	black	黒	n
+眼睛	eye	目	n
+耳朵	ear	耳	n
+嘴	mouth	口	n
+手	hand	手	n
+脚	foot	足	n
+头	head	頭	n
+心	heart	心	n
+身体	body	体	n
+病	illness	病気	n
+医院	hospital	病院	n
+医生	doctor	医者	n
+药	medicine	薬	n
+钱	money	お金	n
+银行	bank	銀行	n
+商店	shop	店	n
+机场	airport	空港	n
+火车	train	電車	n
+飞机	airplane	飛行機	n
+地图	map	地図	n
+照片	photo	写真	n
+音乐	music	音楽	n
+电影	movie	映画	n
+游戏	game	ゲーム	n
+运动	sports	スポーツ	n
+足球	soccer	サッカー	n
+篮球	basketball	バスケットボール	n
+旅行	travel	旅行	n
+假期	vacation	休み	n
+会议	meeting	会議	n
+报告	report	報告	n
+计划	plan	計画	n
+目标	goal	目標	n
+结果	result	結果	n
+原因	reason	原因	n
+方法	method	方法	n
+意思	meaning	意味	n
+内容	content	内容	n
+情况	situation	状況	n
+机会	opportunity	機会	n
+经验	experience	経験	n
+知识	knowledge	知識	n
+技术	technology	技術	n
+科学	science	科学	n
+文化	culture	文化	n
+历史	history	歴史	n
+语言	language	言語	n
+故事	story	物語	n
+新闻	news	ニュース	n
+信	letter	手紙	n
+礼物	gift	プレゼント	n
+花	flower	花	n
+树	tree	木	n
+山	mountain	山	n
+海	sea	海	n
+河	river	川	n
+岛	island	島	n
+猫	cat	猫	n
+狗	dog	犬	n
+鸟	bird	鳥	n
+马	horse	馬	n
+是	to be	です	v
+有	to have	ある	v
+在	to be at	いる	v
+去	to go	行く	v
+来	to come	来る	v
+回	to return	帰る	v
+到	to arrive	着く	v
+走	to walk	歩く	v
+跑	to run	走る	v
+看	to look	見る	v
+见	to see	会う	v
+听	to listen	聞く	v
+说	to say	言う	v
+讲	to speak	話す	v
+问	to ask	聞く	v
+回答	to answer	答える	v
+读	to read	読む	v
+写	to write	書く	v
+学	to learn	学ぶ	v
+学习	to study	勉強する	v
+教	to teach	教える	v
+做	to do	する	v
+干	to do	やる	v
+吃	to eat	食べる	v
+喝	to drink	飲む	v
+买	to buy	買う	v
+卖	to sell	売る	v
+用	to use	使う	v
+想	to want / to think	思う	v
+要	to need	要る	v
+会	can	できる	aux
+能	can	できる	aux
+喜欢	to like	好き	v
+爱	to love	愛する	v
+讨厌	to hate	嫌い	v
+知道	to know	知る	v
+觉得	to feel	感じる	v
+认为	to think	思う	v
+希望	to hope	望む	v
+需要	to need	必要	v
+开始	to start	始める	v
+结束	to end	終わる	v
+完成	to finish	完成する	v
+打开	to open	開ける	v
+关	to close	閉める	v
+放	to put	置く	v
+拿	to take	取る	v
+给	to give	あげる	v
+送	to send	送る	v
+收	to receive	受け取る	v
+找	to look for	探す	v
+等	to wait	待つ	v
+坐	to sit	座る	v
+站	to stand	立つ	v
+睡	to sleep	寝る	v
+起床	to get up	起きる	v
+洗	to wash	洗う	v
+穿	to wear	着る	v
+住	to live	住む	v
+玩	to play	遊ぶ	v
+笑	to laugh	笑う	v
+哭	to cry	泣く	v
+工作	to work	働く	v
+休息	to rest	休む	v
+帮助	to help	助ける	v
+支持	to support	支える	v
+改变	to change	変える	v
+解决	to solve	解決する	v
+决定	to decide	決める	v
+准备	to prepare	準備する	v
+参加	to join	参加する	v
+相信	to believe	信じる	v
+记得	to remember	覚える	v
+忘记	to forget	忘れる	v
+懂	to understand	分かる	v
+明白	to understand	分かる	v
+发	to send	送る	v
+接	to receive	受ける	v
+打电话	to call	電話する	v
+上网	to go online	ネットする	v
+下载	to download	ダウンロードする	v
+上传	to upload	アップロードする	v
+安装	to install	インストールする	v
+运行	to run	実行する	v
+保存	to save	保存する	v
+删除	to delete	削除する	v
+搜索	to search	検索する	v
+修改	to modify	修正する	v
+好	good	良い	adj
+坏	bad	悪い	adj
+大	big	大きい	adj
+小	small	小さい	adj
+多	many	多い	adj
+少	few	少ない	adj
+高	tall	高い	adj
+低	low	低い	adj
+长	long	長い	adj
+短	short	短い	adj
+新	new	新しい	adj
+旧	old	古い	adj
+快	fast	速い	adj
+慢	slow	遅い	adj
+热	hot	暑い	adj
+冷	cold	寒い	adj
+暖和	warm	暖かい	adj
+凉	cool	涼しい	adj
+早	early	早い	adj
+晚	late	遅い	adj
+贵	expensive	高い	adj
+便宜	cheap	安い	adj
+漂亮	pretty	きれい	adj
+美	beautiful	美しい	adj
+丑	ugly	醜い	adj
+容易	easy	簡単	adj
+难	difficult	難しい	adj
+重要	important	重要	adj
+简单	simple	簡単	adj
+复杂	complex	複雑	adj
+清楚	clear	はっきり	adj
+方便	convenient	便利	adj
+安全	safe	安全	adj
+危险	dangerous	危険	adj
+正确	correct	正しい	adj
+错	wrong	間違い	adj
+一样	same	同じ	adj
+不同	different	違う	adj
+忙	busy	忙しい	adj
+累	tired	疲れた	adj
+饿	hungry	お腹が空いた	adj
+渴	thirsty	喉が渇いた	adj
+高兴	happy	嬉しい	adj
+开心	happy	楽しい	adj
+难过	sad	悲しい	adj
+生气	angry	怒った	adj
+害怕	afraid	怖い	adj
+紧张	nervous	緊張	adj
+舒服	comfortable	楽	adj
+有趣	interesting	面白い	adj
+无聊	boring	つまらない	adj
+好吃	delicious	おいしい	adj
+好看	good-looking	かっこいい	adj
+可爱	cute	可愛い	adj
+奇怪	strange	変	adj
+真的	really	本当	adv
+很	very	とても	adv
+太	too	とても	adv
+非常	extremely	非常に	adv
+特别	especially	特に	adv
+最	most	最も	adv
+更	more	もっと	adv
+都	all	みんな	adv
+也	also	も	adv
+还	still	まだ	adv
+再	again	また	adv
+又	again	また	adv
+就	then	すぐ	adv
+才	only then	やっと	adv
+已经	already	もう	adv
+正在	in progress	〜している	adv
+马上	immediately	すぐに	adv
+经常	often	よく	adv
+常常	often	よく	adv
+总是	always	いつも	adv
+有时	sometimes	時々	adv
+从来不	never	決して	adv
+一起	together	一緒に	adv
+先	first	先に	adv
+然后	then	それから	conj
+因为	because	なぜなら	conj
+所以	so	だから	conj
+但是	but	しかし	conj
+可是	but	でも	conj
+而且	moreover	そして	conj
+或者	or	または	conj
+如果	if	もし	conj
+虽然	although	けれども	conj
+只要	as long as	さえすれば	conj
+为了	for	ために	prep
+关于	about	について	prep
+对	towards	に対して	prep
+从	from	から	prep
+到	to	まで	prep
+和	and	と	conj
+跟	with	と	conj
+比	than	より	prep
+一	one	一	num
+二	two	二	num
+三	three	三	num
+四	four	四	num
+五	five	五	num
+六	six	六	num
+七	seven	七	num
+八	eight	八	num
+九	nine	九	num
+十	ten	十	num
+百	hundred	百	num
+千	thousand	千	num
+万	ten thousand	万	num
+零	zero	ゼロ	num
+个	(measure word)	個	mw
+次	time (occurrence)	回	mw
+件	(measure word)	件	mw
+本	(measure word for books)	冊	mw
+张	(measure word for flat things)	枚	mw
+只	(measure word for animals)	匹	mw
+位	(measure word for people)	人	mw
+的	(possessive particle)	の	part
+了	(completed action)	た	part
+吗	(question particle)	か	part
+呢	(question particle)	ね	part
+吧	(suggestion particle)	でしょう	part
+啊	(emphasis particle)	ああ	part
+着	(continuous state)	ている	part
+过	(experienced action)	たことがある	part
+得	(structural particle)	ほど	part
+地	(adverbial particle)	に	part
+我	i	私	pron
+你	you	あなた	pron
+他	he	彼	pron
+她	she	彼女	pron
+它	it	それ	pron
+我们	we	私たち	pron
+你们	you (plural)	あなたたち	pron
+他们	they	彼ら	pron
+大家	everyone	みんな	pron
+自己	oneself	自分	pron
+别人	others	他人	pron
+每	every	毎	attr
+所有	all	すべて	attr
+一些	some	いくつか	attr
+很多	a lot	たくさん	attr
+一点	a little	少し	attr
+一样	same	同じ	attr
+其他	other	その他	attr
+哪个	which	どれ	pron
+这样	like this	こんな	pron
+那样	like that	あんな	pron
+这里	here	ここ	pron
+回去	to go back	帰る	v
+回来	to come back	戻る	v
+起来	to get up	起きる	v
+出去	to go out	出かける	v
+进来	to come in	入る	v
+出来	to come out	出てくる	v
+一下	a bit	ちょっと	adv
+一直	always	ずっと	adv
+一定	certainly	きっと	adv
+一般	generally	普通	adv
+几乎	almost	ほとんど	adv
+差不多	almost	ほぼ	adv
+大概	probably	たぶん	adv
+也许	maybe	もしかすると	adv
+当然	of course	もちろん	adv
+其实	actually	実は	adv
+终于	finally	やっと	adv
+本来	originally	本来	adv
+突然	suddenly	突然	adv
+到底	after all	一体	adv
+难道	could it be	まさか	adv
+无论	no matter	どんなに	conj
+不过	however	でも	conj
+因此	therefore	したがって	conj
+例如	for example	例えば	adv
+比如	for example	例えば	adv
+特别	particular	特に	adv
+主要	main	主な	attr
+基本	basic	基本	attr
+一般	general	一般	attr
+自由	freedom	自由	n
+和平	peace	平和	n
+幸福	happiness	幸せ	n
+健康	health	健康	n
+生活	life	生活	n
+生命	life	命	n
+未来	future	未来	n
+过去	past	過去	n
+现在	present	現在	n
+爱情	love	愛	n
+婚姻	marriage	結婚	n
+家庭	family	家庭	n
+社会	society	社会	n
+经济	economy	経済	n
+政治	politics	政治	n
+教育	education	教育	n
+环境	environment	環境	n
+自然	nature	自然	n
+动物	animal	動物	n
+植物	plant	植物	n
+食品	food	食品	n
+衣服	clothes	服	n
+鞋子	shoes	靴	n
+帽子	hat	帽子	n
+手表	watch	時計	n
+钥匙	key	鍵	n
+包	bag	かばん	n
+桌子	table	机	n
+椅子	chair	椅子	n
+门	door	ドア	n
+窗	window	窓	n
+床	bed	ベッド	n
+房间	room	部屋	n
+厨房	kitchen	台所	n
+厕所	toilet	トイレ	n
+公园	park	公園	n
+图书馆	library	図書館	n
+餐厅	restaurant	レストラン	n
+超市	supermarket	スーパー	n
+地铁	subway	地下鉄	n
+公交车	bus	バス	n
+自行车	bicycle	自転車	n
+护照	passport	パスポート	n
+签证	visa	ビザ	n
+票	ticket	切符	n
+地址	address	住所	n
+号码	number	番号	n
+密码	password	パスワード	n
+账号	account	アカウント	n
+文件	file	ファイル	n
+表格	form	表	n
+数据	data	データ	n
+网络	network	ネットワーク	n
+网站	website	サイト	n
+软件	software	ソフト	n
+系统	system	システム	n
+功能	function	機能	n
+版本	version	バージョン	n
+错误	error	エラー	n
+信息	information	情報	n
+消息	message	メッセージ	n
+邮件	email	メール	n
+标题	title	タイトル	n
+内容	content	内容	n
+东西	stuff	物	n
+颜色	color	色	n
+声音	sound	音	n
+味道	taste	味	n
+重量	weight	重さ	n
+速度	speed	速度	n
+温度	temperature	温度	n
+高度	height	高さ	n
+长度	length	長さ	n
+大小	size	大きさ	n
+数量	quantity	数量	n
+价格	price	値段	n
+费用	cost	費用	n
+工资	salary	給料	n
+成本	cost	コスト	n
+利润	profit	利益	n
+收入	income	収入	n
+支出	expense	支出	n
+预算	budget	予算	n
+合同	contract	契約	n
+客户	client	顧客	n
+产品	product	製品	n
+市场	market	市場	n
+品牌	brand	ブランド	n
+广告	advertisement	広告	n
+销售	sales	販売	n
+服务	service	サービス	n
+质量	quality	品質	n
+管理	management	管理	n
+团队	team	チーム	n
+项目	project	プロジェクト	n
+任务	task	タスク	n
+进度	progress	進捗	n
+流程	process	流れ	n
+标准	standard	基準	n
+规则	rule	ルール	n
+要求	requirement	要求	n
+条件	condition	条件	n
+限制	limit	制限	n
+建议	suggestion	提案	n
+意见	opinion	意見	n
+态度	attitude	態度	n
+责任	responsibility	責任	n
+权利	right	権利	n
+义务	obligation	義務	n
+能力	ability	能力	n
+水平	level	レベル	n
+性格	personality	性格	n
+习惯	habit	習慣	n
+兴趣	interest	趣味	n
+爱好	hobby	趣味	n
+梦想	dream	夢	n
+理想	ideal	理想	n
+目标	target	目標	n
+成绩	grade	成績	n
+考试	exam	試験	n
+作业	homework	宿題	n
+课程	course	コース	n
+专业	major	専攻	n
+研究	research	研究	n
+实验	experiment	実験	n
+理论	theory	理論	n
+实践	practice	実践	n
+艺术	art	芸術	n
+文学	literature	文学	n
+哲学	philosophy	哲学	n
+宗教	religion	宗教	n
+法律	law	法律	n
+警察	police	警察	n
+犯罪	crime	犯罪	n
+法院	court	裁判所	n
+政府	government	政府	n
+总统	president	大統領	n
+选举	election	選挙	n
+战争	war	戦争	n
+军队	army	軍隊	n
+敌人	enemy	敵	n
+武器	weapon	武器	n
+灾难	disaster	災害	n
+事故	accident	事故	n
+地震	earthquake	地震	n
+火灾	fire	火事	n
+洪水	flood	洪水	n
+疫情	epidemic	疫病	n
+疫苗	vaccine	ワクチン	n
+病毒	virus	ウイルス	n
+细菌	bacteria	細菌	n
+细胞	cell	細胞	n
+基因	gene	遺伝子	n
+血液	blood	血	n
+骨头	bone	骨	n
+肌肉	muscle	筋肉	n
+皮肤	skin	皮膚	n
+头发	hair	髪	n
+脸	face	顔	n
+鼻子	nose	鼻	n
+牙齿	tooth	歯	n
+舌头	tongue	舌	n
+脖子	neck	首	n
+肩膀	shoulder	肩	n
+胳膊	arm	腕	n
+腿	leg	脚	n
+手指	finger	指	n
+指甲	fingernail	爪	n
+心脏	heart	心臓	n
+肺	lungs	肺	n
+胃	stomach	胃	n
+肝	liver	肝臓	n
+肾	kidney	腎臓	n
+脑子	brain	脳	n
+神经	nerve	神経	n
+体温	body temperature	体温	n
+血压	blood pressure	血圧	n
+体重	weight	体重	n
+身高	height	身長	n
+年龄	age	年齢	n
+性别	gender	性別	n
+生日	birthday	誕生日	n
+年龄	age	年齢	n
